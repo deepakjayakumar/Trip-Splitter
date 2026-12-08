@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trip Splitter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="brand">
+          <span class="mark" aria-hidden="true">TS</span>
+          <div>
+            <p class="eyebrow">Shared travel costs</p>
+            <h1>Trip Splitter</h1>
+          </div>
+        </div>
+        <p class="lede">Record the spend. Split it fairly. See who owes whom.</p>
+      </header>
+
+      <div class="layout">
+        <aside class="sidebar">
+          <form id="new-trip-form" class="new-trip">
+            <label for="trip-name">New trip</label>
+            <div class="row">
+              <input
+                id="trip-name"
+                name="name"
+                type="text"
+                maxlength="60"
+                placeholder="Goa weekend"
+                required
+                autocomplete="off"
+              />
+              <button type="submit">Add</button>
+            </div>
+            <p id="trip-error" class="error" role="alert"></p>
+          </form>
+          <h2 class="sidebar-title">Your trips</h2>
+          <ul id="trip-list" class="trip-list"></ul>
+        </aside>
+        <main id="workspace" class="workspace" aria-live="polite"></main>
+      </div>
+    </div>
+    <script src="settle.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
